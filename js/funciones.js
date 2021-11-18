@@ -3,18 +3,32 @@ function cargaPreguntas()
 {
 	let url="https://madarme.gitlab.io/persistencia_parcial/preguntas.json";
 	let m="";
+	let correcta =0;
 	fetch(url).then(response=>response.json()).then(response=>{
 
 		for(var i = 0; i < response.length; i++){
-			m+="<br>"+response[i].PREGUNTA;
+
+			m+="<br>"+response[i].PREGUNTA+
+			"<br>"+
+			" Opcion 1:  "+response[i].OPCION1+
+			"   Opcion 2:  "+response[i].OPCION2+
+			"   Opcion 3:  "+response[i].OPCION3+
+			"   Opcion 4:  "+response[i].OPCION4+
+			"<br>";
+
+			
+			
 		}
 
-		document.getElementById("universidades").innerHTML=m;
+		document.getElementById("cuestionario").innerHTML=m;
 
 	});
 }
 
+function leerUsuario(){
 
+	document.getElementById("fraseUsuario").innerHTML=m;
+}
 
 
 
