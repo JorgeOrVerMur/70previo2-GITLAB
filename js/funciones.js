@@ -71,19 +71,21 @@ function leerUsuario(){
 
 	function leer()
 	{
-		//let numero1=document.getElementsByName("numero1");
-		let numero1=document.getElementById("numero1");
-		let numero2=document.getElementById("numero2");
+		
+		let numero1=document.getElementById("nombre");
+		let numero2=document.getElementById("cantidad");
 		let mensaje=document.getElementById("mensaje");
 
 
-		let msg="Los datos leídos fueron:"+nombre.value+","+cantidad.value;
+		let msg="Hola "+nombre.value+" a continuacion tiene el resultado de"+cantidad.value;
 		msg+=leerCamposCheck(check,nombre,cantidad);
-		//msg+="El color seleccionado fue:"+leerCamposRadio(radio);
+		
 		
 		nombre.value="";
 		cantidad.value="";
 		mensaje.innerHTML=msg;
+
+		return msg;
 
 	}
 
